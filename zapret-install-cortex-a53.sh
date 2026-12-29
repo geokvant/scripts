@@ -10,4 +10,4 @@ cd /tmp/zapret/apk
 apk add --allow-untrusted /tmp/zapret/apk/zapret-72.20260307-r1.apk
 apk add --allow-untrusted /tmp/zapret/apk/luci-app-zapret-72.20260307-r1.apk
 # remove apks
-rm -r /tmp/zapret/
+#rm -r /tmp/zapret/
