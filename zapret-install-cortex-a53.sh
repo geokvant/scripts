@@ -1,3 +1,4 @@
+#!/bin/sh
 mkdir /tmp/zapret
 cd /tmp/zapret
 curl -kL --output /tmp/zapret/zapret.zip https://github.com/remittor/zapret-openwrt/releases/download/v72.20260307/zapret_v72.20260307_aarch64_cortex-a53.zip
